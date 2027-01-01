@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "about": "About",
+    "work": "Selected work",
+    "writing": "Writing",
+    "contact": "Contact",
+    "available": "OPEN TO IDEAS"
+  },
+  "hero": {
+    "eyebrow": "SOFTWARE ENGINEER · SOFTWARE ARCHITECTURE & BACKEND ENGINEERING",
+    "firstLine": "Engineering",
+    "secondLine": "with intention.",
+    "description": "I build software systems, explore architectural trade-offs, and share practical engineering lessons from real-world projects.",
+    "cta": "Explore my work",
+    "secondary": "A little about me",
+    "location": "BASED IN IRAN · WORKING GLOBALLY",
+    "visualLabel": "DESIGN · BUILD · REFINE",
+    "scroll": "SCROLL TO EXPLORE"
+  },
+  "about": {
+    "kicker": "THE APPROACH",
+    "title": "Thoughtful systems.",
+    "titleAccent": "Practical engineering.",
+    "body": "I'm Mahdi Mahmoudi, a software engineer focused on backend engineering and software architecture. I enjoy turning complex requirements into understandable systems, making deliberate design decisions, and staying close to the code that brings those decisions to life.",
+    "principleOne": "Clarity over cleverness",
+    "principleOneText": "Readable code and explicit decisions make systems easier to evolve.",
+    "principleTwo": "Architecture with context",
+    "principleTwoText": "Patterns are tools. Constraints, people and trade-offs shape the solution.",
+    "principleThree": "Learn by building",
+    "principleThreeText": "The best lessons come from applying ideas to real problems."
+  },
+  "work": {
+    "kicker": "SELECTED WORK",
+    "title": "Things I've",
+    "titleAccent": "been building.",
+    "description": "A selection of engineering work, experiments and systems I've helped shape. More detail will find its way here over time.",
+    "featured": "FEATURED",
+    "selected": "SELECTED WORK"
+  },
+  "writing": {
+    "kicker": "NOTES & IDEAS",
+    "title": "Thinking",
+    "titleAccent": "out loud.",
+    "description": "Practical notes on architecture, backend engineering and the decisions behind building software that lasts."
+  },
+  "contact": {
+    "kicker": "START A CONVERSATION",
+    "title": "Have a good",
+    "titleAccent": "problem to solve?",
+    "description": "I'm always interested in thoughtful conversations, meaningful engineering challenges and ideas worth exploring.",
+    "button": "Say hello",
+    "note": "GOOD IDEAS START WITH A CONVERSATION"
+  },
+  "footer": {
+    "made": "BUILT WITH CURIOSITY & CARE",
+    "top": "BACK TO TOP"
+  }
+}

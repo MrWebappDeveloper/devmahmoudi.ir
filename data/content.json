@@ -1,0 +1,64 @@
+{
+  "profile": {
+    "name": "Mahdi Mahmoudi",
+    "role": "Software Engineer",
+    "focus": ["Software Architecture", "Backend Engineering"],
+    "website": "https://devmahmoudi.com",
+    "github": "https://github.com/devmahmoudi"
+  },
+  "projects": [
+    {
+      "id": "reservation-platform",
+      "featured": true,
+      "category": "SYSTEM DESIGN · BACKEND",
+      "year": "2026",
+      "name": "Reservation Platform",
+      "description": "A domain-driven booking platform shaped around flexible bookable resources, event sessions, eligibility rules and reliable payment workflows.",
+      "stack": ["Laravel", "PostgreSQL", "Redis", "Docker", "REST API"]
+    },
+    {
+      "id": "modular-toolkit",
+      "featured": true,
+      "category": "OPEN SOURCE · DEVELOPER EXPERIENCE",
+      "year": "2025 — 2026",
+      "name": "Modular Laravel Toolkit",
+      "description": "A growing ecosystem of reusable packages that explores clean boundaries, contracts and provider-driven integrations across application features.",
+      "stack": ["PHP", "Laravel", "Livewire", "Architecture"]
+    },
+    {
+      "id": "deployment-platform",
+      "featured": false,
+      "category": "INFRASTRUCTURE · DELIVERY",
+      "year": "2025",
+      "name": "Containerized Delivery Workflow",
+      "description": "A practical deployment setup for a multi-repository application, with isolated services, CI pipelines and repeatable environments.",
+      "stack": ["Docker", "GitLab CI", "Next.js", "Supabase"]
+    }
+  ],
+  "articles": [
+    {
+      "id": "architecture-tradeoffs",
+      "date": "COMING SOON",
+      "readTime": "6 MIN READ",
+      "title": "Architecture Is the Art of Trade-offs",
+      "excerpt": "Why good architecture is less about finding perfect patterns and more about making constraints and consequences explicit.",
+      "tags": ["Architecture", "Decision making"]
+    },
+    {
+      "id": "eligibility-rules",
+      "date": "COMING SOON",
+      "readTime": "8 MIN READ",
+      "title": "Making Business Rules Discoverable",
+      "excerpt": "A look at modeling eligibility policies so that the backend remains the source of truth while clients stay adaptable.",
+      "tags": ["Backend", "API design"]
+    },
+    {
+      "id": "small-team-delivery",
+      "date": "COMING SOON",
+      "readTime": "5 MIN READ",
+      "title": "Reliable Delivery Without a Platform Team",
+      "excerpt": "Lessons from building repeatable delivery workflows with containers, CI pipelines and a small engineering team.",
+      "tags": ["DevOps", "Practical"]
+    }
+  ]
+}
